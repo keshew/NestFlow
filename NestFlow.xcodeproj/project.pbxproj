@@ -7,18 +7,74 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		3AC4A11E2FC8790C003F2BE2 /* NestFlowApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3AC4A11D2FC8790C003F2BE2 /* NestFlowApp.swift */; };
-		3AC4A1202FC8790C003F2BE2 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3AC4A11F2FC8790C003F2BE2 /* ContentView.swift */; };
 		3AC4A1222FC8790E003F2BE2 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 3AC4A1212FC8790E003F2BE2 /* Assets.xcassets */; };
 		3AC4A1252FC8790E003F2BE2 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 3AC4A1242FC8790E003F2BE2 /* Preview Assets.xcassets */; };
+		3AC4B0022FC8790E003F2BE2 /* NestFlowApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3AC4B0012FC8790E003F2BE2 /* NestFlowApp.swift */; };
+		3AC4B0042FC8790E003F2BE2 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3AC4B0032FC8790E003F2BE2 /* ContentView.swift */; };
+		3AC4B0062FC8790E003F2BE2 /* NestFlowTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3AC4B0052FC8790E003F2BE2 /* NestFlowTheme.swift */; };
+		3AC4B0082FC8790E003F2BE2 /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3AC4B0072FC8790E003F2BE2 /* Models.swift */; };
+		3AC4B00A2FC8790E003F2BE2 /* DataStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3AC4B0092FC8790E003F2BE2 /* DataStore.swift */; };
+		3AC4B00C2FC8790E003F2BE2 /* AppViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3AC4B00B2FC8790E003F2BE2 /* AppViewModel.swift */; };
+		3AC4B00E2FC8790E003F2BE2 /* SplashView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3AC4B00D2FC8790E003F2BE2 /* SplashView.swift */; };
+		3AC4B0102FC8790E003F2BE2 /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3AC4B00F2FC8790E003F2BE2 /* OnboardingView.swift */; };
+		3AC4B0122FC8790E003F2BE2 /* MainTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3AC4B0112FC8790E003F2BE2 /* MainTabView.swift */; };
+		3AC4B0142FC8790E003F2BE2 /* DashboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3AC4B0132FC8790E003F2BE2 /* DashboardView.swift */; };
+		3AC4B0162FC8790E003F2BE2 /* BirdGroupsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3AC4B0152FC8790E003F2BE2 /* BirdGroupsView.swift */; };
+		3AC4B0182FC8790E003F2BE2 /* AddGroupView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3AC4B0172FC8790E003F2BE2 /* AddGroupView.swift */; };
+		3AC4B01A2FC8790E003F2BE2 /* CoopsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3AC4B0192FC8790E003F2BE2 /* CoopsView.swift */; };
+		3AC4B01E2FC8790E003F2BE2 /* ProductionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3AC4B01D2FC8790E003F2BE2 /* ProductionView.swift */; };
+		3AC4B0202FC8790E003F2BE2 /* AddRecordView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3AC4B01F2FC8790E003F2BE2 /* AddRecordView.swift */; };
+		3AC4B0222FC8790E003F2BE2 /* SortingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3AC4B0212FC8790E003F2BE2 /* SortingView.swift */; };
+		3AC4B0242FC8790E003F2BE2 /* StorageView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3AC4B0232FC8790E003F2BE2 /* StorageView.swift */; };
+		3AC4B0262FC8790E003F2BE2 /* SalesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3AC4B0252FC8790E003F2BE2 /* SalesView.swift */; };
+		3AC4B02A2FC8790E003F2BE2 /* CustomersView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3AC4B0292FC8790E003F2BE2 /* CustomersView.swift */; };
+		3AC4B02E2FC8790E003F2BE2 /* OrdersView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3AC4B02D2FC8790E003F2BE2 /* OrdersView.swift */; };
+		3AC4B0342FC8790E003F2BE2 /* FinanceView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3AC4B0332FC8790E003F2BE2 /* FinanceView.swift */; };
+		3AC4B0362FC8790E003F2BE2 /* ExpensesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3AC4B0352FC8790E003F2BE2 /* ExpensesView.swift */; };
+		3AC4B03A2FC8790E003F2BE2 /* CalendarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3AC4B0392FC8790E003F2BE2 /* CalendarView.swift */; };
+		3AC4B03E2FC8790E003F2BE2 /* TasksView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3AC4B03D2FC8790E003F2BE2 /* TasksView.swift */; };
+		3AC4B0422FC8790E003F2BE2 /* AlertsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3AC4B0412FC8790E003F2BE2 /* AlertsView.swift */; };
+		3AC4B0442FC8790E003F2BE2 /* ReportsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3AC4B0432FC8790E003F2BE2 /* ReportsView.swift */; };
+		3AC4B0462FC8790E003F2BE2 /* NotesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3AC4B0452FC8790E003F2BE2 /* NotesView.swift */; };
+		3AC4B04A2FC8790E003F2BE2 /* HistoryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3AC4B0492FC8790E003F2BE2 /* HistoryView.swift */; };
+		3AC4B04C2FC8790E003F2BE2 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3AC4B04B2FC8790E003F2BE2 /* SettingsView.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
 		3AC4A11A2FC8790C003F2BE2 /* NestFlow.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = NestFlow.app; sourceTree = BUILT_PRODUCTS_DIR; };
-		3AC4A11D2FC8790C003F2BE2 /* NestFlowApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NestFlowApp.swift; sourceTree = "<group>"; };
-		3AC4A11F2FC8790C003F2BE2 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
 		3AC4A1212FC8790E003F2BE2 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		3AC4A1242FC8790E003F2BE2 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		3AC4A12B2FC8796D003F2BE2 /* NestFlow.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = NestFlow.entitlements; sourceTree = "<group>"; };
+		3AC4A12C2FC87972003F2BE2 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		3AC4B0012FC8790E003F2BE2 /* NestFlowApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NestFlowApp.swift; sourceTree = "<group>"; };
+		3AC4B0032FC8790E003F2BE2 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		3AC4B0052FC8790E003F2BE2 /* NestFlowTheme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NestFlowTheme.swift; sourceTree = "<group>"; };
+		3AC4B0072FC8790E003F2BE2 /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+		3AC4B0092FC8790E003F2BE2 /* DataStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DataStore.swift; sourceTree = "<group>"; };
+		3AC4B00B2FC8790E003F2BE2 /* AppViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppViewModel.swift; sourceTree = "<group>"; };
+		3AC4B00D2FC8790E003F2BE2 /* SplashView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SplashView.swift; sourceTree = "<group>"; };
+		3AC4B00F2FC8790E003F2BE2 /* OnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingView.swift; sourceTree = "<group>"; };
+		3AC4B0112FC8790E003F2BE2 /* MainTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainTabView.swift; sourceTree = "<group>"; };
+		3AC4B0132FC8790E003F2BE2 /* DashboardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DashboardView.swift; sourceTree = "<group>"; };
+		3AC4B0152FC8790E003F2BE2 /* BirdGroupsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BirdGroupsView.swift; sourceTree = "<group>"; };
+		3AC4B0172FC8790E003F2BE2 /* AddGroupView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddGroupView.swift; sourceTree = "<group>"; };
+		3AC4B0192FC8790E003F2BE2 /* CoopsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CoopsView.swift; sourceTree = "<group>"; };
+		3AC4B01D2FC8790E003F2BE2 /* ProductionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProductionView.swift; sourceTree = "<group>"; };
+		3AC4B01F2FC8790E003F2BE2 /* AddRecordView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddRecordView.swift; sourceTree = "<group>"; };
+		3AC4B0212FC8790E003F2BE2 /* SortingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SortingView.swift; sourceTree = "<group>"; };
+		3AC4B0232FC8790E003F2BE2 /* StorageView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StorageView.swift; sourceTree = "<group>"; };
+		3AC4B0252FC8790E003F2BE2 /* SalesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SalesView.swift; sourceTree = "<group>"; };
+		3AC4B0292FC8790E003F2BE2 /* CustomersView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CustomersView.swift; sourceTree = "<group>"; };
+		3AC4B02D2FC8790E003F2BE2 /* OrdersView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OrdersView.swift; sourceTree = "<group>"; };
+		3AC4B0332FC8790E003F2BE2 /* FinanceView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FinanceView.swift; sourceTree = "<group>"; };
+		3AC4B0352FC8790E003F2BE2 /* ExpensesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExpensesView.swift; sourceTree = "<group>"; };
+		3AC4B0392FC8790E003F2BE2 /* CalendarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalendarView.swift; sourceTree = "<group>"; };
+		3AC4B03D2FC8790E003F2BE2 /* TasksView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TasksView.swift; sourceTree = "<group>"; };
+		3AC4B0412FC8790E003F2BE2 /* AlertsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AlertsView.swift; sourceTree = "<group>"; };
+		3AC4B0432FC8790E003F2BE2 /* ReportsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReportsView.swift; sourceTree = "<group>"; };
+		3AC4B0452FC8790E003F2BE2 /* NotesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotesView.swift; sourceTree = "<group>"; };
+		3AC4B0492FC8790E003F2BE2 /* HistoryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HistoryView.swift; sourceTree = "<group>"; };
+		3AC4B04B2FC8790E003F2BE2 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -51,8 +107,37 @@
 		3AC4A11C2FC8790C003F2BE2 /* NestFlow */ = {
 			isa = PBXGroup;
 			children = (
-				3AC4A11D2FC8790C003F2BE2 /* NestFlowApp.swift */,
-				3AC4A11F2FC8790C003F2BE2 /* ContentView.swift */,
+				3AC4B0012FC8790E003F2BE2 /* NestFlowApp.swift */,
+				3AC4B0032FC8790E003F2BE2 /* ContentView.swift */,
+				3AC4B0052FC8790E003F2BE2 /* NestFlowTheme.swift */,
+				3AC4B0072FC8790E003F2BE2 /* Models.swift */,
+				3AC4B0092FC8790E003F2BE2 /* DataStore.swift */,
+				3AC4B00B2FC8790E003F2BE2 /* AppViewModel.swift */,
+				3AC4B00D2FC8790E003F2BE2 /* SplashView.swift */,
+				3AC4B00F2FC8790E003F2BE2 /* OnboardingView.swift */,
+				3AC4B0112FC8790E003F2BE2 /* MainTabView.swift */,
+				3AC4B0132FC8790E003F2BE2 /* DashboardView.swift */,
+				3AC4B0152FC8790E003F2BE2 /* BirdGroupsView.swift */,
+				3AC4B0172FC8790E003F2BE2 /* AddGroupView.swift */,
+				3AC4B0192FC8790E003F2BE2 /* CoopsView.swift */,
+				3AC4B01D2FC8790E003F2BE2 /* ProductionView.swift */,
+				3AC4B01F2FC8790E003F2BE2 /* AddRecordView.swift */,
+				3AC4B0212FC8790E003F2BE2 /* SortingView.swift */,
+				3AC4B0232FC8790E003F2BE2 /* StorageView.swift */,
+				3AC4B0252FC8790E003F2BE2 /* SalesView.swift */,
+				3AC4B0292FC8790E003F2BE2 /* CustomersView.swift */,
+				3AC4B02D2FC8790E003F2BE2 /* OrdersView.swift */,
+				3AC4B0332FC8790E003F2BE2 /* FinanceView.swift */,
+				3AC4B0352FC8790E003F2BE2 /* ExpensesView.swift */,
+				3AC4B0392FC8790E003F2BE2 /* CalendarView.swift */,
+				3AC4B03D2FC8790E003F2BE2 /* TasksView.swift */,
+				3AC4B0412FC8790E003F2BE2 /* AlertsView.swift */,
+				3AC4B0432FC8790E003F2BE2 /* ReportsView.swift */,
+				3AC4B0452FC8790E003F2BE2 /* NotesView.swift */,
+				3AC4B0492FC8790E003F2BE2 /* HistoryView.swift */,
+				3AC4B04B2FC8790E003F2BE2 /* SettingsView.swift */,
+				3AC4A12C2FC87972003F2BE2 /* Info.plist */,
+				3AC4A12B2FC8796D003F2BE2 /* NestFlow.entitlements */,
 				3AC4A1212FC8790E003F2BE2 /* Assets.xcassets */,
 				3AC4A1232FC8790E003F2BE2 /* Preview Content */,
 			);
@@ -137,8 +222,35 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				3AC4A1202FC8790C003F2BE2 /* ContentView.swift in Sources */,
-				3AC4A11E2FC8790C003F2BE2 /* NestFlowApp.swift in Sources */,
+				3AC4B0022FC8790E003F2BE2 /* NestFlowApp.swift in Sources */,
+				3AC4B0042FC8790E003F2BE2 /* ContentView.swift in Sources */,
+				3AC4B0062FC8790E003F2BE2 /* NestFlowTheme.swift in Sources */,
+				3AC4B0082FC8790E003F2BE2 /* Models.swift in Sources */,
+				3AC4B00A2FC8790E003F2BE2 /* DataStore.swift in Sources */,
+				3AC4B00C2FC8790E003F2BE2 /* AppViewModel.swift in Sources */,
+				3AC4B00E2FC8790E003F2BE2 /* SplashView.swift in Sources */,
+				3AC4B0102FC8790E003F2BE2 /* OnboardingView.swift in Sources */,
+				3AC4B0122FC8790E003F2BE2 /* MainTabView.swift in Sources */,
+				3AC4B0142FC8790E003F2BE2 /* DashboardView.swift in Sources */,
+				3AC4B0162FC8790E003F2BE2 /* BirdGroupsView.swift in Sources */,
+				3AC4B0182FC8790E003F2BE2 /* AddGroupView.swift in Sources */,
+				3AC4B01A2FC8790E003F2BE2 /* CoopsView.swift in Sources */,
+				3AC4B01E2FC8790E003F2BE2 /* ProductionView.swift in Sources */,
+				3AC4B0202FC8790E003F2BE2 /* AddRecordView.swift in Sources */,
+				3AC4B0222FC8790E003F2BE2 /* SortingView.swift in Sources */,
+				3AC4B0242FC8790E003F2BE2 /* StorageView.swift in Sources */,
+				3AC4B0262FC8790E003F2BE2 /* SalesView.swift in Sources */,
+				3AC4B02A2FC8790E003F2BE2 /* CustomersView.swift in Sources */,
+				3AC4B02E2FC8790E003F2BE2 /* OrdersView.swift in Sources */,
+				3AC4B0342FC8790E003F2BE2 /* FinanceView.swift in Sources */,
+				3AC4B0362FC8790E003F2BE2 /* ExpensesView.swift in Sources */,
+				3AC4B03A2FC8790E003F2BE2 /* CalendarView.swift in Sources */,
+				3AC4B03E2FC8790E003F2BE2 /* TasksView.swift in Sources */,
+				3AC4B0422FC8790E003F2BE2 /* AlertsView.swift in Sources */,
+				3AC4B0442FC8790E003F2BE2 /* ReportsView.swift in Sources */,
+				3AC4B0462FC8790E003F2BE2 /* NotesView.swift in Sources */,
+				3AC4B04A2FC8790E003F2BE2 /* HistoryView.swift in Sources */,
+				3AC4B04C2FC8790E003F2BE2 /* SettingsView.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -264,16 +376,20 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = NestFlow/NestFlow.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_ASSET_PATHS = "\"NestFlow/Preview Content\"";
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = NestFlow/Info.plist;
+				INFOPLIST_KEY_NSCameraUsageDescription = "Allow to use your camera in this application";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -281,9 +397,13 @@
 				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = com.nastyflownest.NestFlow;
 				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
+				TARGETED_DEVICE_FAMILY = 1;
 			};
 			name = Debug;
 		};
@@ -292,16 +412,20 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = NestFlow/NestFlow.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_ASSET_PATHS = "\"NestFlow/Preview Content\"";
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = NestFlow/Info.plist;
+				INFOPLIST_KEY_NSCameraUsageDescription = "Allow to use your camera in this application";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -309,9 +433,13 @@
 				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = com.nastyflownest.NestFlow;
 				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
+				TARGETED_DEVICE_FAMILY = 1;
 			};
 			name = Release;
 		};

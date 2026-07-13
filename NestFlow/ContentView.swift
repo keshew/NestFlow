@@ -1,21 +1,33 @@
-//
-//  ContentView.swift
-//  NestFlow
-//
-//  Created by Антон on 28/5/26.
-//
-
 import SwiftUI
 
 struct ContentView: View {
+    @EnvironmentObject var appVM: AppViewModel
+    @State private var showSplash = true
+
     var body: some View {
-        Text("Hello, world!")
-            .padding()
+        ZStack {
+            if showSplash {
+                SplashView(isVisible: $showSplash)
+                    .zIndex(2)
+            } else if !appVM.onboardingDone {
+                OnboardingView()
+                    .transition(.asymmetric(insertion: .opacity, removal: .move(edge: .leading)))
+                    .zIndex(1)
+            } else {
+                MainTabView()
+                    .transition(.opacity)
+                    .zIndex(0)
+            }
+        }
+        .animation(.easeInOut(duration: 0.4), value: showSplash)
+        .animation(.easeInOut(duration: 0.4), value: appVM.onboardingDone)
     }
 }
 
 struct ContentView_Previews: PreviewProvider {
     static var previews: some View {
         ContentView()
+            .environmentObject(AppViewModel())
+            .environmentObject(DataStore.shared)
     }
 }

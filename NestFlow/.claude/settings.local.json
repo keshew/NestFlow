@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(find /Users/anton/Desktop/NestFlow -type f | sort | head -60)",
+      "Bash(mkdir -p /Users/anton/.claude/projects/-Users-anton-Desktop-NestFlow-NestFlow/memory)",
+      "Bash(python3 -c \"from PIL import Image, ImageDraw, ImageFilter; print\\('PIL OK'\\)\")",
+      "Bash(pip3 install *)",
+      "Bash(python3 -c \"from PIL import Image; print\\('OK'\\)\")",
+      "Bash(sed -i '' 's/\"egg\\\\.fill\"/\"tray.fill\"/g' /Users/anton/Desktop/NestFlow/NestFlow/DashboardView.swift /Users/anton/Desktop/NestFlow/NestFlow/ReportsView.swift /Users/anton/Desktop/NestFlow/NestFlow/BirdGroupsView.swift /Users/anton/Desktop/NestFlow/NestFlow/ProductionView.swift /Users/anton/Desktop/NestFlow/NestFlow/SplashView.swift /Users/anton/Desktop/NestFlow/NestFlow/AddGroupView.swift /Users/anton/Desktop/NestFlow/NestFlow/OnboardingView.swift)",
+      "Bash(sed -i '' 's/\"bird\\\\.fill\"/\"pawprint.fill\"/g' /Users/anton/Desktop/NestFlow/NestFlow/DashboardView.swift /Users/anton/Desktop/NestFlow/NestFlow/BirdGroupsView.swift /Users/anton/Desktop/NestFlow/NestFlow/AddGroupView.swift /Users/anton/Desktop/NestFlow/NestFlow/OnboardingView.swift)"
+    ]
+  }
+}
